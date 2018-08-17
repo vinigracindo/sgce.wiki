@@ -1,0 +1,1 @@
+O SGCE está sendo desenvolvido baseado no SGCE criado pela Universidade Federal de Pampa que foi descontinuado.
