@@ -23,7 +23,7 @@
   </tr>
 </table>
 
-# Descrição
+# Visão
 
 <table>
   <tr>
@@ -41,14 +41,6 @@
   <tr>
     <td>Usuário (Sem autenticação)</td>
     <td>Não consegue visualizar (Página 404).</td>
-  </tr>
-  <tr>
-    <th>Atores</th>
-    <td>Operadores Cadastrados</td>
-  </tr>
-  <tr>
-    <th>Permissão Requerida</th>
-    <td>core|evento|can view evento</td>
   </tr>
 </table>
 
