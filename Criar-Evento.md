@@ -23,6 +23,27 @@
   </tr>
 </table>
 
+# Visão
+
+<table>
+  <tr>
+    <th>Tipo de Usuário</th>
+    <th>Visão</th>
+  </tr>
+  <tr>
+    <td>Administrador (super usuário)</td>
+    <td>Pode criar evento.</td>
+  </tr>
+  <tr>
+    <td>Usuário Autenticado</td>
+    <td>Pode criar evento.</td>
+  </tr>
+  <tr>
+    <td>Usuário (Sem autenticação)</td>
+    <td>Não pode criar evento (Página 404).</td>
+  </tr>
+</table>
+
 # Campos
 
 ### Cadastro
