@@ -1,3 +1,4 @@
 Eventos
 
-[Cria evento](https://github.com/vinigracindo/sgce/wiki/Criar-Evento)
+[Criar evento](https://github.com/vinigracindo/sgce/wiki/Criar-Evento)
+[Listar eventos](https://github.com/vinigracindo/sgce/wiki/Listar-Eventos)
